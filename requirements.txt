@@ -1,0 +1,4 @@
+rich>=13.7.0
+yfinance>=0.2.36
+anthropic>=0.25.0
+requests>=2.32.0
